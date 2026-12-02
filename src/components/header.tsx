@@ -93,7 +93,10 @@ function SearchBox() {
 
   useEffect(() => {
     if (timer.current) clearTimeout(timer.current);
-    if (q.trim().length < 2) return setSuggestions([]);
+    if (q.trim().length < 2) {
+      setSuggestions([]);
+      return;
+    }
     timer.current = setTimeout(async () => {
       const res = await fetch(`/api/search?suggest=${encodeURIComponent(q.trim())}`);
       if (res.ok) setSuggestions((await res.json()).suggestions);

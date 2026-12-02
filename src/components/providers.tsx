@@ -103,7 +103,9 @@ export function Providers({
   const [location, setLoc] = useState(initialLocation);
   const [panel, setPanel] = useState<AppCtx["panel"]>(null);
 
-  useEffect(() => setLoc(initialLocation), [initialLocation]);
+  useEffect(() => {
+    setLoc(initialLocation);
+  }, [initialLocation]);
 
   const setLocation = useCallback<AppCtx["setLocation"]>(
     async (input) => {
