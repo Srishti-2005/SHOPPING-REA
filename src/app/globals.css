@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* Shopying (Meesho-inspired) brand: plum-magenta primary, vibrant rose accent. */
+@theme {
+  --color-brand: #9f2089;
+  --color-brand-50: #fdf2fa;
+  --color-brand-100: #fce7f6;
+  --color-brand-700: #7a1568;
+  --color-accent: #f43397;
+  --font-sans: "Segoe UI", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background: #f8f7fa;
+  color: #18181b;
+}
+
+/* Thin scrollbars for horizontal rails and category strip. */
+.overflow-x-auto {
+  scrollbar-width: thin;
+}
